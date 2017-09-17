@@ -4,7 +4,7 @@
 This class just handle the format of cleaning job!
 
 member: a list of 9 handler:
-
+`
   [0]handler of whole data: C
 
   [1]handler of clean part of data: C_clean
@@ -22,7 +22,7 @@ member: a list of 9 handler:
   [7]handler of the Weights: W
 
   [8]handler of the feature vectors: X
-
+'
 constructor:
 
    __init__: create an empty list for handlers
