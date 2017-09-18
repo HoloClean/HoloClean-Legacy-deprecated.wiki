@@ -9,19 +9,18 @@ member: a list of 9 handler:
 
   [1]handler of clean part of data: C_clean
 
-  [2]handler of label of the clean data: Y_clean
+  [2]handler of don't know data : C_dk
 
-  [3]handler of don't know data : C_dk
+  [3]handler of predicted label of the don't know data: Y_pred
 
-  [4]handler of label of the don't know data: Y_init
+  [4]handler of domain of the don't know data:Domain
 
-  [5]handler of predicted label of the don't know data: Y_pred
+  [5]handler of the Weights: W
 
-  [6]handler of domain of the don't know data:Domain
+  [6]handler of the feature vectors: X
 
-  [7]handler of the Weights: W
+  [7]handler of lables: Y
 
-  [8]handler of the feature vectors: X
 '
 constructor:
 
