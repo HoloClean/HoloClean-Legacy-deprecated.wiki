@@ -45,7 +45,7 @@ methods:
 
     register(Dataframe,table_name): This method registers the dataframe to the database with the table table_name
 
-    retrive(dataframe,sql): This method takes dataframe and sql query and return dataframe
+    retrive(dataset handler,sql): This method takes dataframe and sql query and return dataframe
 
     add(dataset handler, pandas_dataframes): This method add a pandas_dataframe to the database with the dataset_handler
 
