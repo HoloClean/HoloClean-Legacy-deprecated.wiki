@@ -21,7 +21,7 @@ member: a list of 9 handler:
 
   [7]handler of lables: Y
 
-'
+
 constructor:
 
    __init__: create an empty list for handlers
