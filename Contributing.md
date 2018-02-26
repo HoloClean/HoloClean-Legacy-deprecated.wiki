@@ -16,14 +16,14 @@ We use a simplified version of [GitFlow](http://nvie.com/posts/a-successful-git-
 It is the expectation that any time a pull request is submitted from a branch `<feature_branch>` to `<develop>` that the developer submitting the pull request has ensured:
 
 1. All current tests for the code base pass on this branch
-  - Not just tests for that feature
+   - Not just tests for that feature
 2. All style guidelines have been met 
-  - The code itself should adhere to [PEP8](https://www.python.org/dev/peps/pep-0008/)
-  - Any unused code has been removed
+   - The code itself should adhere to [PEP8](https://www.python.org/dev/peps/pep-0008/)
+   - Any unused code has been removed
 3. Any relevant documentation (pydocs, user tutorial) have been generated
-  - If a user tutorial was created, this must be reviewed as well
+   - If a user tutorial was created, this must be reviewed as well
 4. A technical changelog has been generated for the reviewer, this can be bullet points
-  - Put this changelog inside the pull request
+   - Put this changelog inside the pull request
 
 
 
