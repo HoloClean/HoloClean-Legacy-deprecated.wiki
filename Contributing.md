@@ -12,3 +12,11 @@ We use a simplified version of [GitFlow](http://nvie.com/posts/a-successful-git-
 6. Eventually, two reviewers are assigned to the `develop` branch as a whole, and then the `master` branch receives the changes from `develop`
 
 ## PR submission requirements
+
+It is the expectation that any time a pull request is submitted from a branch `<feature_branch>` to `<develop>` that the developer submitting the pull request has ensured:
+
+1. All current tests for the code base pass on this branch
+2. All style guidelines have been met (PEP8, pydocs)
+3. Any relevant documentation (pydocs, user tutorial) have been generated
+4. A technical changelog has been generated for the reviewer, this can be bullet points
+
