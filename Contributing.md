@@ -26,4 +26,8 @@ It is the expectation that any time a pull request is submitted from a branch `<
    - Put this changelog inside the pull request
 
 
+## Committing guidelines
+
+When committing to any `feature` branch, please include an issue reference # in your commit. That way everyone knows what issues are seeing active development.
+
 
