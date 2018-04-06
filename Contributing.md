@@ -5,10 +5,11 @@
 When an issue is created , it should have the following items in the description:
 
 What is the priority of the issue?(urgent, medium,low)
-1)A general description of the issue
-2) What are the benefits of fixing this issue?
-3) What is the cost of fixing this issue?
-4)(Optional) Ideas about the implementation
+
+1. A general description of the issue
+2. What are the benefits of fixing this issue?
+3. What is the cost of fixing this issue?
+4. (Optional) Ideas about the implementation
 
 ## Development workflow
 
