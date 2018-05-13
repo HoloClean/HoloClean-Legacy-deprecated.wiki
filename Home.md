@@ -22,7 +22,7 @@ __Note: All development and bug fixing should occur on a `feature-*` branch__
 3. The developer works on the branch `feature-*` until they have met the requirements to submit a PR
 4. A PR is submitted, and the reviewer ensures that the PR requirements are met
 5. The reviewer accepts the pull request
-6. Eventually, two reviewers are assigned to the `develop` branch as a whole, and then the `master` branch receives the changes from `dev`
+6. Eventually, two reviewers are assigned to the `dev` branch as a whole, and then the `master` branch receives the changes from `dev`
 
 ## PR submission requirements
 
