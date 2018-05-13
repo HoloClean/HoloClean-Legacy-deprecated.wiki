@@ -3,6 +3,7 @@ We have one known issue where users who have an older version of certifi install
 This can be done by simply deleting the folder containing the package. Its location can be determined by typing the following code into a python interpreter.
 
 import certifi
+
 certifi.where()
 
 
